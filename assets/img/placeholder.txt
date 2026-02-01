@@ -1,0 +1,21 @@
+/* Placeholder for default course image */
+/* This file serves as a placeholder. 
+   Replace with actual image files for better presentation.
+   
+   Recommended images:
+   - default-course.jpg (400x300px)
+   - web-dev.jpg
+   - python.jpg
+   - database.jpg
+   - marketing.jpg
+   - mobile-dev.jpg
+   - data-science.jpg
+   
+   You can download free stock images from:
+   - Unsplash.com
+   - Pexels.com
+   - Pixabay.com
+*/
+
+Default course image placeholder.
+Place your course images in this directory.
